@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "name": "fsdfs",
+      "lastName": "dfg",
+      "address": "dfg",
+      "state": "India",
+      "id": "_qcGF6NasA4"
+    },
+    {
+      "name": "aa",
+      "lastName": "dfg",
+      "address": "dfg",
+      "state": "India",
+      "id": "gQ9B6v6icWY"
+    },
+    {
+      "name": "aa",
+      "lastName": "dfg",
+      "address": "dfg",
+      "state": "India",
+      "id": "eZOklBSEz9c"
+    },
+    {
+      "name": "adfasdf",
+      "lastName": "asdfasdf",
+      "address": "asdfsdf",
+      "state": "India",
+      "id": "7qbzSKeQiJY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
